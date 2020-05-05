@@ -48,6 +48,6 @@ Die Erweiterten Fragestellungen <sup>1</sup> beziehen sich auf Codierungs Detail
    * Werden für den Gerätezugriff Timeouts und Maßnahmen zum Abfangen von Fehlern verwendet?
    * Wird vor dem Zugriff auf Dateien geprüft, ob sie auch vorhanden sind?
 
-### Referneces
+### Referenzen
 
 1. vgl. Bath, G., McKay, J., Praxiswissen Softwaretest. Test Analyst und Technical Test Analyst, 3. üb. Auflage, Dpunkt.verlag, 2015, S 479 ff.
