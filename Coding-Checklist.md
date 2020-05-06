@@ -1,4 +1,6 @@
-The Coding Checklist contains various requirements and coding aspects to be consider during development.
+The Coding Checklist contains requirements and coding aspects to be considered during development.
+
+The following key points can be used to check, whether various aspects were considered and key components are present.
 
 ## Coding Checklist
 
@@ -11,7 +13,7 @@ The Coding Checklist contains various requirements and coding aspects to be cons
    * Design Principles & Design Patterns
 3. Logging
 4. Error-Handling
-5. Notifications
+5. Confirmation & Error Messages
 6. Non-functional requirements
    * Performance
    * Security
