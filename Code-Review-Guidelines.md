@@ -4,7 +4,7 @@ Bei der Durchführung eines Code Reviews sollten folgende Fragen berücksichtigt
 
 ### Grundlegende Fragestellungen
 
-Die folgenden grundlegenden Fragen sollten bei jedem Code Review überprüft werden.
+Diese grundlegenden Fragen sollten bei jedem Code Review überprüft werden:
 
 1. Implementiert der Code den Entwurf vollständig und korrekt? (Ticketabgleich)
 2. Fügt sich der Code gut in die bestehende Anwendungs-Architektur ein?
@@ -14,7 +14,8 @@ Die folgenden grundlegenden Fragen sollten bei jedem Code Review überprüft wer
 
 ### Weitere Aspekte
 
-Die Erweiterten Fragestellungen <sup>1</sup> beziehen sich auf Codierungs Details.
+Die folgenden weiteren Fragestellungen werden in „Praxiswissen Softwaretest - Test Analyst und Technical Test Analyst“ <sup>1</sup> beschrieben.
+Diese können als weitere Orientierungshilfe beim Code Review dienen.
 
 1. Code-Struktur
    * Gibt es Auffälligkeiten in der Codestruktur?
@@ -54,4 +55,4 @@ Die Erweiterten Fragestellungen <sup>1</sup> beziehen sich auf Codierungs Detail
 
 ### Referenzen
 
-1. vgl. Bath, G., McKay, J., Praxiswissen Softwaretest. Test Analyst und Technical Test Analyst, 3. üb. Auflage, Dpunkt.verlag, 2015, S 479 ff.
+1. Bath, G., McKay, J., Praxiswissen Softwaretest. Test Analyst und Technical Test Analyst, 3. üb. Auflage, Dpunkt.verlag, 2015, S 479 ff.
