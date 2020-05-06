@@ -1,6 +1,6 @@
 The Coding Checklist contains requirements and coding aspects to be considered during development.
 
-The following key points can be used to check, whether various aspects were considered and key components are present.
+The following key points can be used to check, whether various aspects were considered and important components are present.
 
 ## Coding Checklist
 
