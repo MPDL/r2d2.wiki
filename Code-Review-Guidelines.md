@@ -1,4 +1,8 @@
-### Grundlegende Anforderungen
+Code Reviews sind ein wichtiges Mittel, um die Qualität des Codes sicherzustellen.
+
+Bei der Durchführung eines Code Reviews sollten folgende Fragen berücksichtigt werden.
+
+### Grundlegende Fragestellungen
 
 Die folgenden grundlegenden Fragen sollten bei jedem Code Review überprüft werden.
 
@@ -8,7 +12,7 @@ Die folgenden grundlegenden Fragen sollten bei jedem Code Review überprüft wer
 4. Sind die Änderungen im Ticket und im Code ausreichend dokumentiert?
 5. Ist die Funktionalität des Codes ausreichend durch automatisierte Tests abgesichert?
 
-### Erweiterte Fragestellungen
+### Weitere Aspekte
 
 Die Erweiterten Fragestellungen <sup>1</sup> beziehen sich auf Codierungs Details.
 
